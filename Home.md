@@ -9,6 +9,16 @@ Ya teniendo claras las variables que se van a utilizar, se realizó el diagrama 
 
 Ahora ya teniendo claro el sistema, se aplicó la lógica dentro del programa CODESYS con Ladder de la siguiente forma.
 
+![image](https://github.com/Dikid16/Parcial-2/assets/65243655/a5150a69-d1bf-4a4a-89e5-0a1e1de99108)
+![image](https://github.com/Dikid16/Parcial-2/assets/65243655/79534ba3-fc6d-44d2-93ba-54c098060170)
+![image](https://github.com/Dikid16/Parcial-2/assets/65243655/53399f5a-1973-41a5-954d-c7f74b3bd3c7)
+![image](https://github.com/Dikid16/Parcial-2/assets/65243655/a9c6bdc1-8660-4756-bb23-214d2c6ad3bf)
+![image](https://github.com/Dikid16/Parcial-2/assets/65243655/02a1383b-e6c4-4529-8025-1f8f87936019)
+![image](https://github.com/Dikid16/Parcial-2/assets/65243655/03fa0d16-908e-4a15-b423-dd734eff2b57)
+![image](https://github.com/Dikid16/Parcial-2/assets/65243655/8788bfec-4e48-48c1-a3e1-472179fc9616)
+
+
+
 Por último en esta etapa de diseño, se realizó un diagrama de circuito eléctrico por medio de la herramienta Tinkercad.
 
 ![Diseño circuito eléctrico](https://github.com/Dikid16/Parcial-2/assets/102059573/44911d11-c80a-4a68-a96b-783a769e9696)
