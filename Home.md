@@ -131,6 +131,7 @@ Por último en esta etapa de diseño, se realizó un diagrama de circuito eléct
 ![Diseño circuito eléctrico](https://github.com/Dikid16/Parcial-2/assets/102059573/44911d11-c80a-4a68-a96b-783a769e9696)
 
 Referencias
+
 2.4 Physical addressing – autonomy. (s. f.). https://autonomylogic.com/docs/2-4-physical-addressing/
 
 Muy Fácil De Hacer. (2016, 12 marzo). Proyectos | Cinta Transportadora Casera (muy fácil de hacer) [Vídeo]. YouTube. https://www.youtube.com/watch?v=7UsmJgHU6wk
