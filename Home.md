@@ -11,4 +11,4 @@ Ahora ya teniendo claro el sistema, se aplicó la lógica dentro del programa CO
 
 Por último en esta etapa de diseño, se realizó un diagrama de circuito eléctrico por medio de la herramienta Tinkercad.
 
-[Swanky Robo-Curcan.pdf](https://github.com/Dikid16/Parcial-2/files/14913740/Swanky.Robo-Curcan.pdf)
+![Diseño circuito eléctrico](https://github.com/Dikid16/Parcial-2/assets/102059573/44911d11-c80a-4a68-a96b-783a769e9696)
