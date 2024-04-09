@@ -108,12 +108,6 @@ VAR_GLOBAL | Conteo_Cajas | CTU | Contador de cajas
 VAR_GLOBAL | Conteo | WORD | Variable de conteo
 
 
-
-</body>
-
-</html>
-
-
 Ya teniendo claras las variables que se van a utilizar, se realizó el diagrama de secuencia para representar el funcionamiento del sistema y comprender el paso a paso de lo que ingresa y lo que sale. Se puede observar en el siguiente diagrama.
 
 ![DiagramaSecuencial drawio (1)](https://github.com/Dikid16/Parcial-2/assets/102059573/b3bb9349-c6df-40a0-8ff4-5255872b9c1b)
@@ -135,3 +129,14 @@ Ahora ya teniendo claro el sistema, se aplicó la lógica dentro del programa CO
 Por último en esta etapa de diseño, se realizó un diagrama de circuito eléctrico por medio de la herramienta Tinkercad.
 
 ![Diseño circuito eléctrico](https://github.com/Dikid16/Parcial-2/assets/102059573/44911d11-c80a-4a68-a96b-783a769e9696)
+
+Referencias
+2.4 Physical addressing – autonomy. (s. f.). https://autonomylogic.com/docs/2-4-physical-addressing/
+
+Muy Fácil De Hacer. (2016, 12 marzo). Proyectos | Cinta Transportadora Casera (muy fácil de hacer) [Vídeo]. YouTube. https://www.youtube.com/watch?v=7UsmJgHU6wk
+
+Alabajos, I., & Alabajos, I. (2023, 3 abril). Funciones, tipos y características de los pistones del coche. RO-DES Recambios | Tienda online de piezas de desguace. https://www.rodesrecambios.es/blog/motores/elementos-del-motor/pistones-del-vehiculo-funcionamiento-tipos-y-caracteristicas/#:~:text=Funcionamiento%20del%20pist%C3%B3n,-Puede%20que%20creas&text=Cada%20vez%20que%20realizan%20el,el%20pist%C3%B3n%20hacia%20el%20cig%C3%BCe%C3%B1al.
+
+</body>
+
+</html>
