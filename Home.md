@@ -15,7 +15,9 @@ Ahora ya teniendo claro el sistema, se aplicó la lógica dentro del programa CO
 ![image](https://github.com/Dikid16/Parcial-2/assets/65243655/a9c6bdc1-8660-4756-bb23-214d2c6ad3bf)
 ![image](https://github.com/Dikid16/Parcial-2/assets/65243655/02a1383b-e6c4-4529-8025-1f8f87936019)
 ![image](https://github.com/Dikid16/Parcial-2/assets/65243655/03fa0d16-908e-4a15-b423-dd734eff2b57)
-![image](https://github.com/Dikid16/Parcial-2/assets/65243655/8788bfec-4e48-48c1-a3e1-472179fc9616)
+![image](https://github.com/Dikid16/Parcial-2/assets/65243655/9731770b-3e07-479b-bea6-5178582e62f6)
+![image](https://github.com/Dikid16/Parcial-2/assets/65243655/8b01a64d-5fed-49c6-80f5-a1e2ce8f368e)
+
 
 
 
